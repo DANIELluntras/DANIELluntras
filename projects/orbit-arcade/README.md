@@ -124,3 +124,15 @@ Sub produsul eligibil apare o singură sugestie discretă cu diferența reală d
 - Pentru componente, specificația este tradusă într-un beneficiu verificabil. La RAM verificăm compatibilitatea și diferențiem capacitatea de impactul măsurat asupra performanței.
 - Verificăm dacă alternativa păstrează funcțiile importante, inclusiv citirea discurilor. Afișăm separat accesoriile necesare și costul complet. Dacă nu există un beneficiu documentat relevant, omitem recomandarea.
 - Clientul poate păstra produsul sau alege explicit înlocuirea. Înlocuirea recalculează totalul, verifică prețul și stocul, păstrează cantitatea și permite anularea ultimei modificări. Sugestia închisă nu reapare pentru aceeași configurație.
+
+## Intră prin jocul tău
+
+Selectorul „What do you play?” include Formula 1 (seria F1), PUBG și Call of Duty. Fiecare pagină are link direct pentru clipuri și creatori, o scenă originală, o provocare opțională și acces imediat la produse. Pe telefon primul gest pornește scena. Când compatibilitatea depinde de ediție, cerem titlul exact și platforma.
+
+| Joc | Moment și provocare | Traseu către produse |
+| --- | --- | --- |
+| Formula 1 | Cinci lumini roșii deasupra unui cockpit original. Atingi când se sting și obții un timp de reacție pe telefon. | Selectezi volanul existent, platforma și spațiul disponibil. Vezi cockpituri, prinderi și pedale compatibile. |
+| PUBG | Într-o scenă audio originală, asculți un sunet din mediul ambiant și alegi din ce direcție vine. Există și o variantă vizuală. | Explorezi căști și microfoane, cu filtre pentru conexiune, platformă și confort. |
+| Call of Duty | O probă arcade originală de 10 secunde aprinde panouri violet în ordine aleatorie. Atingi panourile și primești scor de precizie. | Alegi controller sau mouse și tastatură. Pagina prezintă periferice pentru platforma selectată; provocarea pe telefon este recreativă. |
+
+Cardul de rezultat include o invitație „Beat my score” cu link direct spre aceeași provocare. Pentru pilot, lansăm clipuri verticale cu câte o experiență și comparăm participarea, distribuirile, setupurile salvate și comenzile atribuite pe joc. Scenele și sunetele sunt originale. Materialele oficiale și afirmațiile de parteneriat apar numai cu permisiunile corespunzătoare.
