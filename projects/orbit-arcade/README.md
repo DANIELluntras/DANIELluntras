@@ -115,3 +115,12 @@ Play Style → FPS → selectezi mouse-ul din scenă → vezi fișa și prețul 
 | Final personal | Setupul ales primește un cadru final de trei secunde. Vizitatorul îi dă un nume și poate salva configurația sau distribui un link. Produsele și totalul sunt accesibile oricând. |
 
 Pe mobil folosim un intro prerandat ușor sau o compoziție animată din imagini. Încărcăm scena 3D după deschiderea categoriei. Sunet la atingere, subtitluri pentru invitațiile audio, alternativă statică pentru mișcare redusă. Revenirea din produs păstrează scena și selecția, iar vizitele repetate deschid direct magazinul. În pilot măsurăm pe iPhone și Android timpul până la prima interacțiune și fluiditatea gesturilor. Explorarea showroomului rămâne liberă; ideile despre plăți se discută după testarea experienței.
+
+## Upgrade în coș
+
+Sub produsul eligibil apare o singură sugestie discretă cu diferența reală de preț. Exemplu ilustrativ pentru PS5: „Ce primești pentru încă 100 USD?” Deschide o comparație pe loc; checkout rămâne accesibil. Oferta indică modelul exact, ediția și accesoriile incluse.
+
+- Clientul alege jocul și ce îl interesează: claritate, fluiditate sau spațiu. Folosim rezultate documentate pentru acel joc, mod grafic și versiune. Un slider compară capturi autorizate din același cadru. Pentru fluiditate afișăm valorile măsurate și condițiile; o captură statică arată doar imaginea.
+- Pentru componente, specificația este tradusă într-un beneficiu verificabil. La RAM verificăm compatibilitatea și diferențiem capacitatea de impactul măsurat asupra performanței.
+- Verificăm dacă alternativa păstrează funcțiile importante, inclusiv citirea discurilor. Afișăm separat accesoriile necesare și costul complet. Dacă nu există un beneficiu documentat relevant, omitem recomandarea.
+- Clientul poate păstra produsul sau alege explicit înlocuirea. Înlocuirea recalculează totalul, verifică prețul și stocul, păstrează cantitatea și permite anularea ultimei modificări. Sugestia închisă nu reapare pentru aceeași configurație.
