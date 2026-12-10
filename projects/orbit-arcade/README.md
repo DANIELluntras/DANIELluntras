@@ -160,3 +160,7 @@ Branduri candidate pentru extindere pe categorii: Corsair, NZXT, Fractal Design,
 Game Room Décor cuprinde figurine, obiecte de colecție, lămpi, postere, desk mats și suporturi de controller. Pentru Fortnite și alte francize includem produse licențiate. Fiecare piesă poate fi previzualizată pe raft sau birou cu dimensiunile afișate.
 
 Ambalaj ORBIT ARCADE: carton exterior de transport, cutie de prezentare mov-prună mat cu siglă în relief, hârtie de mătase, sigiliu violet și inserție adaptată produsului. Pentru echipamente voluminoase păstrăm protecția producătorului și personalizăm experiența prin manșon sau plic. Kitul pentru producători include o mostră de prezentare și un card cu QR către showroom. Serie foto propusă: cutie închisă, sigiliu deschis, produs în inserție, pregătire de expediere. Imaginile de concept se etichetează ca randări până când avem prototipul fizic.
+
+## Regula permanentă pentru fotografii de produs
+
+Pentru orice produs prezentat, folosim exclusiv fotografii furnizate de producător pentru modelul și varianta exacte. Înregistrăm sursa oficială și verificăm condițiile de utilizare înainte de lansarea comercială. În lipsa fotografiei oficiale, afișăm produsul textual. Regula se aplică și imaginilor de produs din bannere, scene, configurator și coș.
