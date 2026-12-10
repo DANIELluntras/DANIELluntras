@@ -152,3 +152,11 @@ Directorul Brands permite căutarea după nume. Acces și prin Shop Gear → cat
 Branduri candidate pentru extindere pe categorii: Corsair, NZXT, Fractal Design, Lian Li, Razer, SteelSeries, HyperX, MSI, Alienware, MOZA și Thrustmaster. Importul include gamele relevante pentru gaming, în funcție de datele și ofertele disponibile. Prezența în plan indică o țintă de catalog; statutul comercial se validează separat.
 
 **Shop This Setup:** o singură scenă combină produse de la producători diferiți. Pe telefon atingi produsul, îi schimbi modelul sau bifezi „I own this”. Lista de cumpărături include doar selecțiile dorite. Filtrul de brand rămâne opțional.
+
+## VR Motion, decor și unboxing
+
+În zona PUBG / Call of Duty, o scenă de showroom prezintă o platformă omnidirecțională VR, cască, vestă haptică și controlere arcade optice pentru jocuri. Vizitatorul rotește stația și vede amprenta la sol. Etichetele disting inspirația tematică de suportul efectiv: fiecare combinație joc, ediție, platformă și periferic necesită verificare înainte de listare ca fiind compatibilă.
+
+Game Room Décor cuprinde figurine, obiecte de colecție, lămpi, postere, desk mats și suporturi de controller. Pentru Fortnite și alte francize includem produse licențiate. Fiecare piesă poate fi previzualizată pe raft sau birou cu dimensiunile afișate.
+
+Ambalaj ORBIT ARCADE: carton exterior de transport, cutie de prezentare mov-prună mat cu siglă în relief, hârtie de mătase, sigiliu violet și inserție adaptată produsului. Pentru echipamente voluminoase păstrăm protecția producătorului și personalizăm experiența prin manșon sau plic. Kitul pentru producători include o mostră de prezentare și un card cu QR către showroom. Serie foto propusă: cutie închisă, sigiliu deschis, produs în inserție, pregătire de expediere. Imaginile de concept se etichetează ca randări până când avem prototipul fizic.
