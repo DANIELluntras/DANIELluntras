@@ -103,3 +103,15 @@ Play Style → FPS → selectezi mouse-ul din scenă → vezi fișa și prețul 
 - **Camera și scaunul.** Clientul introduce dimensiunile camerei și ale biroului. Vederea de sus permite plasarea PC-ului și a scaunului la scară. Trage scaunul înapoi sau rotește-l pentru a vedea spațiul de circulație. Când avem dimensiunile necesare, simulăm și dacă brațele intră sub blat la înălțimea selectată.
 - **Echipament propriu.** Model exact din catalog sau obiect neutru construit din dimensiuni introduse manual. O fotografie poate furniza culoare și context vizual. Pentru o suprapunere aproximativă pe fotografie cerem o lungime de referință și marcarea planului podelei.
 - **Demo propus.** Două carcase, două GPU-uri, un radiator frontal, două scaune și un birou reglabil. Modelăm acest set verificat înainte de extinderea catalogului. Pe telefon oferim și vederi fixe plus planul 2D cotat. Etapa următoare explorează plasarea AR pe dispozitive compatibile și modele 3D furnizate de parteneri.
+
+## Prima vizită — regie și ritm
+
+| Moment | Imagine și gest |
+| --- | --- |
+| 0–1 s | Logo-ul plutește în mijloc pe fundal prună. O fisură roșie pulsează o singură dată. Din prima clipă sunt disponibile Shop și Skip intro. |
+| 1–2 s | Sigla se sparge silențios în trei fragmente mari. Camera trece printre ele. Muchiile fragmentelor devin contururile scenelor Racing, FPS și Build Your PC. |
+| Explorare | Pe telefon apare o scenă centrală și marginea următoarei. Swipe schimbă scena, atingerea o deschide. Numele secțiunilor sunt și butoane accesibile. Pe desktop toate trei rămân la vedere. |
+| Descoperire | O singură invitație contextuală în fiecare moment. La carcasă: „Slide the glass”. După deschidere: „Try your GPU”. După alegere: „See it on your desk”. Indicația dispare după gest. |
+| Final personal | Setupul ales primește un cadru final de trei secunde. Vizitatorul îi dă un nume și poate salva configurația sau distribui un link. Produsele și totalul sunt accesibile oricând. |
+
+Pe mobil folosim un intro prerandat ușor sau o compoziție animată din imagini. Încărcăm scena 3D după deschiderea categoriei. Sunet la atingere, subtitluri pentru invitațiile audio, alternativă statică pentru mișcare redusă. Revenirea din produs păstrează scena și selecția, iar vizitele repetate deschid direct magazinul. În pilot măsurăm pe iPhone și Android timpul până la prima interacțiune și fluiditatea gesturilor. Explorarea showroomului rămâne liberă; ideile despre plăți se discută după testarea experienței.
