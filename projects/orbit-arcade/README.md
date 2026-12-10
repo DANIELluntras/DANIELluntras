@@ -136,3 +136,19 @@ Selectorul „What do you play?” include Formula 1 (seria F1), PUBG și Call o
 | Call of Duty | O probă arcade originală de 10 secunde aprinde panouri violet în ordine aleatorie. Atingi panourile și primești scor de precizie. | Alegi controller sau mouse și tastatură. Pagina prezintă periferice pentru platforma selectată; provocarea pe telefon este recreativă. |
 
 Cardul de rezultat include o invitație „Beat my score” cu link direct spre aceeași provocare. Pentru pilot, lansăm clipuri verticale cu câte o experiență și comparăm participarea, distribuirile, setupurile salvate și comenzile atribuite pe joc. Scenele și sunetele sunt originale. Materialele oficiale și afirmațiile de parteneriat apar numai cu permisiunile corespunzătoare.
+
+## Catalog multi-brand și Shop This Setup
+
+Directorul Brands permite căutarea după nume. Acces și prin Shop Gear → categorie → filtru de marcă. Paginile de joc, showroomurile de brand și configuratorul folosesc aceeași fișă de produs. Fiecare ofertă are model, variantă, comerciant, preț, disponibilitate și data verificării.
+
+| Showroom propus | Categorii de inclus | Interacțiune |
+| --- | --- | --- |
+| Secretlab | Scaune TITAN Evo, birouri MAGNUS și accesoriile compatibile, inclusiv suportul pentru unitatea PC | Ridici blatul și vezi amplasarea unității și organizarea cablurilor |
+| ASUS ROG și TUF Gaming | Carcase PC, componente, monitoare, laptopuri și periferice din gama respectivă | Deschizi panoul și pornești un build cu acea carcasă |
+| Lenovo Legion și LOQ | Laptopuri, desktopuri și accesorii gaming | Alternezi între un setup compact și unul de birou |
+| Acer Predator și Nitro | Monitoare, laptopuri și desktopuri gaming | Schimbi monitorul păstrând același birou |
+| Logitech G | Mouse-uri, tastaturi, mousepaduri, căști, volane și pedale | Compari spațiul rămas pentru mouse cu două layouturi de tastatură |
+
+Branduri candidate pentru extindere pe categorii: Corsair, NZXT, Fractal Design, Lian Li, Razer, SteelSeries, HyperX, MSI, Alienware, MOZA și Thrustmaster. Importul include gamele relevante pentru gaming, în funcție de datele și ofertele disponibile. Prezența în plan indică o țintă de catalog; statutul comercial se validează separat.
+
+**Shop This Setup:** o singură scenă combină produse de la producători diferiți. Pe telefon atingi produsul, îi schimbi modelul sau bifezi „I own this”. Lista de cumpărături include doar selecțiile dorite. Filtrul de brand rămâne opțional.
