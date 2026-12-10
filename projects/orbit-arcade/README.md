@@ -93,3 +93,13 @@ Meniul principal are trei intrări: **Play Style**, **Shop Gear**, **Build a Set
 ### Exemplu de parcurs pe telefon
 
 Play Style → FPS → selectezi mouse-ul din scenă → vezi fișa și prețul → adaugi în setup. Cine cunoaște produsul intră direct prin căutare. Revenirea în scenă păstrează configurația și poziția. Sunetul și mini-jocurile sunt opționale. În mișcare redusă, aceeași compoziție apare ca imagine statică și păstrează toate acțiunile. Pentru pilot alegem FPS, Racing și PC Builder ca să testăm trei interacțiuni distincte înainte de a produce celelalte scene.
+
+## De la interiorul carcasei la camera jucătorului
+
+**Inside My PC** și **In My Room** sunt două perspective ale aceluiași setup salvat. La adăugarea unei piese camera rămâne pe același unghi. Un slider Before / After compară schimbarea. Vizitatorul poate introduce echipamentul pe care îl deține prin căutarea modelului exact.
+
+- **Carcasă.** Panoul lateral devine transparent la atingere. Modelul GPU se aliniază cu slotul și bracketul; radiatorul frontal și ventilatoarele ocupă spațiul lor real. Opțiunea Show clearance afișează distanța dintre componente atunci când geometria și prinderile sunt documentate. Previzualizarea vizuală și validarea tehnică au stări distincte.
+- **Material și lumină.** Aceeași vedere în lumină de zi sau de seară pentru a compara mesh, sticlă fumurie, carcasă albă și iluminare RGB. Aspectul este o simulare. Unghiul și iluminarea rămân fixe la schimbarea produsului.
+- **Camera și scaunul.** Clientul introduce dimensiunile camerei și ale biroului. Vederea de sus permite plasarea PC-ului și a scaunului la scară. Trage scaunul înapoi sau rotește-l pentru a vedea spațiul de circulație. Când avem dimensiunile necesare, simulăm și dacă brațele intră sub blat la înălțimea selectată.
+- **Echipament propriu.** Model exact din catalog sau obiect neutru construit din dimensiuni introduse manual. O fotografie poate furniza culoare și context vizual. Pentru o suprapunere aproximativă pe fotografie cerem o lungime de referință și marcarea planului podelei.
+- **Demo propus.** Două carcase, două GPU-uri, un radiator frontal, două scaune și un birou reglabil. Modelăm acest set verificat înainte de extinderea catalogului. Pe telefon oferim și vederi fixe plus planul 2D cotat. Etapa următoare explorează plasarea AR pe dispozitive compatibile și modele 3D furnizate de parteneri.
