@@ -70,3 +70,26 @@ Fiecare intrare durează aproximativ două secunde, pornește dintr-un detaliu f
 ### Build Your PC
 
 Din pagina fiecărei componente, **Start a build with this part** păstrează piesa aleasă și deschide o carcasă virtuală. Clientul poate porni și de la zero. Fiecare selecție ocupă poziția corespunzătoare în carcasă. Configuratorul verifică socketul și suportul CPU/BIOS, generația RAM, formatul plăcii de bază, spațiul pentru GPU și cooler, puterea și conectorii sursei. Datele lipsă sunt marcate pentru verificare. Totalul se actualizează la fiecare schimbare. Clientul poate salva configurația ori deschide produsele. Prima probă vizuală propusă este traseul cooler → GPU → carcasă → RAM.
+
+## Intrări după joc și după produs
+
+Meniul principal are trei intrări: **Play Style**, **Shop Gear**, **Build a Setup**. Căutarea și coșul rămân la vedere. Același produs apare în mai multe scene dintr-un singur catalog. O scenă oferă cel mult trei puncte interactive vizibile și un buton permanent **View all gear**. Un punct deschide o fișă scurtă cu produsul, prețul și opțiunea de a-l adăuga la setup. Pe telefon folosim puncte mari și o fișă glisantă. Vizitatorul poate sări peste orice introducere.
+
+| Stil | Animație și acțiune |
+| --- | --- |
+| FPS competitiv | O țintă holografică sare între trei panouri. La atingere, camera urmărește cablul mouse-ului până pe birou. Selectezi mouse, tastatură sau mousepad. |
+| Battle royale | Un cerc violet se strânge peste o hartă originală. Harta devine imaginea unui monitor ultrawide. Compari monitoarele și spațiul ocupat. |
+| Co-op | Două stații se aprind simultan. O undă de voce trece de la un microfon la căștile coechipierului. Alegi headset sau microfon și asculți o mostră înregistrată. |
+| Arcade și VR | Un portal dezvăluie ținte din pixeli. Un joc opțional de 15 secunde descoperă controllerele arcade, accesoriile VR și vestele haptice. |
+| Racing și drift | Turometrul dezvăluie cockpitul. Schimbi vederea de la volan la pedale și verifici prinderile pe cadru. |
+| Zbor și spațiu | Un orizont artificial se înclină odată cu joystickul. Alegi joystick, manetă de accelerație sau suport. |
+| RPG și MMO | O combinație de abilități aprinde tastele laterale ale mouse-ului. Alegi numărul și dispunerea butoanelor. |
+| Strategie și simulare | Camera urcă deasupra unei colonii miniaturale și dezvăluie marginile monitorului. Alternezi între un monitor lat și două ecrane pe brațe. |
+| Fighting și retro | Un buton arcade se comprimă, iar camera se retrage spre întregul controller. Alegi între joystick și layout cu butoane direcționale. |
+| Streaming | Un cadru de joc se micșorează într-un preview de transmisie. Aprinzi lumina, activezi camera și asculți microfonul din poziția streamerului. |
+| Couch co-op | Al doilea controller se aprinde și ecranul se împarte în două. Selectezi controllere și stații de încărcare după platformă. |
+| Ritm | Un impuls traversează padurile în ritmul unei secvențe originale. Atingi un pad și explorezi controllerele muzicale după joc și platformă. |
+
+### Exemplu de parcurs pe telefon
+
+Play Style → FPS → selectezi mouse-ul din scenă → vezi fișa și prețul → adaugi în setup. Cine cunoaște produsul intră direct prin căutare. Revenirea în scenă păstrează configurația și poziția. Sunetul și mini-jocurile sunt opționale. În mișcare redusă, aceeași compoziție apare ca imagine statică și păstrează toate acțiunile. Pentru pilot alegem FPS, Racing și PC Builder ca să testăm trei interacțiuni distincte înainte de a produce celelalte scene.
