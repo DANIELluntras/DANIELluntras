@@ -28,7 +28,7 @@ Prima imagine este un cockpit iluminat pe o platformă orbitală. O bandă albă
 
 ## Direcție vizuală și sunet
 
-Grafit mat, aluminiu periat, alb rece și câte o culoare de orientare pe departament. Portocaliu în Garage, violet în Arena. Fotografie de produs mare, etichete simple și prețuri lizibile. Pe telefon scenele devin fotografii cu puncte de produs selectabile prin atingere. Audio pornește prin acțiune explicită, cu mute persistent. Animațiile respectă preferința de mișcare redusă. Navigarea, filtrele și configuratorul funcționează și cu tastatura.
+Fundal aproape negru cu tentă de prună, lumină violet pe muchiile metalice, text alb rece și roșu aprins pentru impulsuri și acțiuni. Fotografie de produs mare, etichete simple și prețuri lizibile. Pe telefon scenele devin fotografii cu puncte de produs selectabile prin atingere. Audio pornește prin acțiune explicită, cu mute persistent. Animațiile respectă preferința de mișcare redusă. Navigarea, filtrele și configuratorul funcționează și cu tastatura.
 
 ## Model comercial
 
@@ -49,3 +49,24 @@ Pregătim un demo mobil și desktop, un clip de 60 de secunde în engleză și o
 | 5. Extindere | FPS Arena, PC Core, laptopuri, birouri și concursuri sponsorizate | Fiecare departament are produse și reguli de compatibilitate validate |
 
 Prima decizie de design: Racing Garage ca experiență principală. Numele, selecția produselor, parteneriatele și premiile sunt propuneri deschise.
+
+## Regia fiecărei categorii
+
+Fiecare intrare durează aproximativ două secunde, pornește dintr-un detaliu fizic și se termină pe produsul selectabil. Catalogul este accesibil imediat. La revenire păstrăm poziția în catalog.
+
+| Categorie | Cadru de intrare |
+| --- | --- |
+| Plăci video | Macro pe paletele coolerului. Un reflex violet trece peste ele, camera se retrage până se văd toate ventilatoarele, apoi placa se aliniază cu modelele din catalog. |
+| RAM | Două module coboară în sloturi. Clemele se închid și un puls roșu traversează difuzoarele. Apar kiturile filtrabile după generație și capacitate. |
+| PC-uri complete | Lumina din interior dezvăluie piesele prin sticlă. Carcasa pivotează și deschide selecția de sisteme. |
+| Procesoare și plăci de bază | Camera urmărește traseele plăcii până la socket. Procesorul coboară și apar familiile compatibile. |
+| Răcire | Camera urmărește furtunul unui AIO de la pompă la radiator. |
+| Surse | Un cablu modular intră în mufă și se aprinde sistemul. |
+| Laptopuri | O linie de lumină se lărgește pe măsură ce se ridică ecranul. |
+| Racing | Acul turometrului urcă la accelerare, camera se retrage din bord până se vede cockpitul. Sunet activat de vizitator. |
+| FPS | Reticulul urmărește trei ținte digitale, apoi camera descoperă perifericele jucătorului. |
+| Birouri | Lumina urmărește muchia blatului, iar camera urcă deasupra setupului pentru alegerea dimensiunii. |
+
+### Build Your PC
+
+Din pagina fiecărei componente, **Start a build with this part** păstrează piesa aleasă și deschide o carcasă virtuală. Clientul poate porni și de la zero. Fiecare selecție ocupă poziția corespunzătoare în carcasă. Configuratorul verifică socketul și suportul CPU/BIOS, generația RAM, formatul plăcii de bază, spațiul pentru GPU și cooler, puterea și conectorii sursei. Datele lipsă sunt marcate pentru verificare. Totalul se actualizează la fiecare schimbare. Clientul poate salva configurația ori deschide produsele. Prima probă vizuală propusă este traseul cooler → GPU → carcasă → RAM.
